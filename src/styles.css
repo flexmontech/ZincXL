@@ -74,23 +74,23 @@
 
 :root, .dark {
   --radius: 0.875rem;
-  --background: oklch(0.16 0.03 245);
+  --background: oklch(0.32 0.09 240);
   --foreground: oklch(0.95 0.015 220);
-  --card: oklch(0.2 0.035 240);
+  --card: oklch(0.38 0.09 238);
   --card-foreground: oklch(0.95 0.015 220);
-  --popover: oklch(0.2 0.035 240);
+  --popover: oklch(0.38 0.09 238);
   --popover-foreground: oklch(0.95 0.015 220);
-  --primary: oklch(0.78 0.13 200);
-  --primary-foreground: oklch(0.16 0.03 245);
-  --secondary: oklch(0.25 0.035 240);
+  --primary: oklch(0.85 0.12 195);
+  --primary-foreground: oklch(0.22 0.08 242);
+  --secondary: oklch(0.42 0.09 236);
   --secondary-foreground: oklch(0.92 0.02 220);
-  --muted: oklch(0.23 0.03 240);
-  --muted-foreground: oklch(0.68 0.03 230);
+  --muted: oklch(0.4 0.08 238);
+  --muted-foreground: oklch(0.82 0.04 220);
   --accent: oklch(0.7 0.12 170);
-  --accent-foreground: oklch(0.16 0.03 245);
+  --accent-foreground: oklch(0.22 0.08 242);
   --destructive: oklch(0.65 0.2 25);
   --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.85 0.05 210 / 12%);
+  --border: oklch(0.9 0.05 210 / 18%);
   --input: oklch(0.85 0.05 210 / 15%);
   --ring: oklch(0.78 0.13 200);
   --chart-1: oklch(0.78 0.13 200);
@@ -98,13 +98,13 @@
   --chart-3: oklch(0.6 0.12 240);
   --chart-4: oklch(0.8 0.12 90);
   --chart-5: oklch(0.65 0.15 280);
-  --sidebar: oklch(0.13 0.028 245);
+  --sidebar: oklch(0.27 0.085 242);
   --sidebar-foreground: oklch(0.9 0.02 220);
   --sidebar-primary: oklch(0.78 0.13 200);
-  --sidebar-primary-foreground: oklch(0.16 0.03 245);
-  --sidebar-accent: oklch(0.22 0.035 240);
+  --sidebar-primary-foreground: oklch(0.22 0.08 242);
+  --sidebar-accent: oklch(0.38 0.09 238);
   --sidebar-accent-foreground: oklch(0.95 0.015 220);
-  --sidebar-border: oklch(0.85 0.05 210 / 10%);
+  --sidebar-border: oklch(0.9 0.05 210 / 16%);
   --sidebar-ring: oklch(0.78 0.13 200);
   --glow: 0 0 40px -8px color-mix(in oklab, var(--primary) 55%, transparent);
   --gradient-ocean: linear-gradient(135deg, var(--primary), var(--accent));
@@ -134,8 +134,8 @@
 }
 @utility ocean-backdrop {
   background:
-    radial-gradient(60% 50% at 70% 0%, color-mix(in oklab, var(--primary) 16%, transparent), transparent 70%),
-    radial-gradient(50% 40% at 10% 100%, color-mix(in oklab, var(--accent) 12%, transparent), transparent 70%),
+    radial-gradient(60% 50% at 70% 0%, color-mix(in oklab, var(--primary) 28%, transparent), transparent 70%),
+    radial-gradient(50% 40% at 10% 100%, color-mix(in oklab, var(--accent) 22%, transparent), transparent 70%),
     var(--background);
 }
 @keyframes shimmer { from { background-position: 150% 0; } to { background-position: -100% 0; } }
