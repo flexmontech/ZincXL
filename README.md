@@ -1,4 +1,4 @@
-# OceanHQ
+# ZincXL
 
 **Portfolio division:** AI & Automation
 
@@ -6,7 +6,7 @@
 Proprietary work. Do not copy without prior written permission or signed contract.
 **FLEXMON TECH intellectual property, IP contract must signed**
 
-OceanHQ is a mini AI agent workspace for tasks, live search, lead generation, document retrieval and client searches.
+ZincXL is a lean AI agent workspace for tasks, live search, lead generation, document retrieval and client searches.
 
-- Stage 1: core design, layout and aesthetics (current)
-- Stage 2: live AI agent with tool-calling and memory
+- Stage 1: core design, layout and shaded zinc aesthetics (complete)
+- Stage 2: lean-credit live AI agent with optional web search, tool-calling, browser history, and settings (current)

@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## ZincXL architecture rules
+
+- Keep AI inference lean on `src/routes/api/chat.ts` using `openai/gpt-6-luna` via `@lovable.dev/ai-gateway` `streamResponse` (`reasoning: { effort: "none" }`, max 8-message window, max 1 tool round, opt-in web search off by default) to minimize credit and API usage.
+- Keep chat history, uploaded local docs, leads, memory, and settings in browser `localStorage` (`src/lib/workspace-store.ts`) with no database dependency unless multi-device persistence is requested.
