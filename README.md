@@ -2,7 +2,7 @@
 
 ZincXL is a lean AI workspace prototype designed to bring conversational assistance, web search, document retrieval, lead capture and lightweight workspace memory into one interface.
 
-**Built by FLEXMON LLC.**
+**Built by FLEXMON LLC. Intellectual Property. Do Not Copy**
 
 ## Core capabilities
 
@@ -38,7 +38,7 @@ Use the scripts in `package.json` for build, preview, lint and test commands.
 
 The chat endpoint uses the Lovable AI Gateway. Access to models and tools depends on the configured gateway, workspace permissions and available credits. Web search is optional and is enabled by the user in the workspace.
 
-Workspace content and settings are stored in browser-side workspace storage in the current implementation. Do not treat this prototype as a secure, multi-user records system.
+Workspace content and settings are stored in browser side workspace storage in the current implementation. 
 
 ## Security and deployment notes
 
@@ -49,7 +49,7 @@ Workspace content and settings are stored in browser-side workspace storage in t
 
 ## Project status
 
-ZincXL is a prototype/workspace build. Validate the deployed configuration, backend persistence, security controls and operating costs before presenting it as a production-ready service.
+ZincXL is a workspace build. Validate the deployed configuration, backend persistence, security controls and operating costs before presenting it as a production ready service.
 
 ## Intellectual property
 
